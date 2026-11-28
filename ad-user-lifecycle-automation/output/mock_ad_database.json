@@ -1,0 +1,51 @@
+﻿{
+    "domain":  "corp.local",
+    "users":  [
+                  {
+                      "Name":  "Jan Kowalski",
+                      "SamAccountName":  "j.kowalski",
+                      "UserPrincipalName":  "j.kowalski@corp.local",
+                      "Department":  "Finance",
+                      "Title":  "Financial Analyst",
+                      "DistinguishedName":  "CN=Jan Kowalski, OU=Disabled_Users,DC=corp,DC=local",
+                      "Enabled":  false,
+                      "ChangePasswordAtLogon":  true,
+                      "MemberOf":  [
+                                       "Domain Users"
+                                   ],
+                      "Description":  "Offboarded on 2026-11-27 via automation"
+                  },
+                  {
+                      "Name":  "Anna Nowak",
+                      "SamAccountName":  "a.nowak",
+                      "UserPrincipalName":  "a.nowak@corp.local",
+                      "Department":  "HR",
+                      "Title":  "IT Recruiter",
+                      "DistinguishedName":  "CN=Anna Nowak,OU=HR,OU=Corp_Users,DC=corp,DC=local",
+                      "Enabled":  true,
+                      "ChangePasswordAtLogon":  true,
+                      "MemberOf":  [
+                                       "Domain Users",
+                                       "GRP_All_Employees",
+                                       "GRP_HR_Access"
+                                   ],
+                      "Description":  "Onboarded on 2026-11-27 via automation"
+                  },
+                  {
+                      "Name":  "Piotr Zielinski",
+                      "SamAccountName":  "p.zielinski",
+                      "UserPrincipalName":  "p.zielinski@corp.local",
+                      "Department":  "IT",
+                      "Title":  "Junior System Administrator",
+                      "DistinguishedName":  "CN=Piotr Zielinski,OU=IT,OU=Corp_Users,DC=corp,DC=local",
+                      "Enabled":  true,
+                      "ChangePasswordAtLogon":  true,
+                      "MemberOf":  [
+                                       "Domain Users",
+                                       "GRP_All_Employees",
+                                       "GRP_IT_Admins"
+                                   ],
+                      "Description":  "Onboarded on 2026-11-27 via automation"
+                  }
+              ]
+}

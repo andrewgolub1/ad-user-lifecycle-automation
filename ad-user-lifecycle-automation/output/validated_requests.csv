@@ -1,0 +1,6 @@
+Action,FirstName,LastName,SamAccountName,Department,Title
+Onboard,Jan,Kowalski,j.kowalski,Finance,Financial Analyst
+Onboard,Anna,Nowak,a.nowak,HR,IT Recruiter
+Onboard,Piotr,Zielinski,p.zielinski,IT,Junior System Administrator
+Offboard,Jan,Kowalski,j.kowalski,Finance,Financial Analys
+Offboard,Tomasz,Wojcik,t.wojcik,Sales,Account Executive

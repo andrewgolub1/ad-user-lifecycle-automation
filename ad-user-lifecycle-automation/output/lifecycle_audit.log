@@ -1,0 +1,5 @@
+﻿[2026-11-27 15:47:46] [INFO] [Mock] ONBOARDED: j.kowalski (j.kowalski@corp.local) | OU: OU=Finance,OU=Corp_Users,DC=corp,DC=local | Groups: GRP_All_Employees, GRP_Finance_Access | TempPass: Mes*C43xH#k7
+[2026-11-27 15:47:46] [INFO] [Mock] ONBOARDED: a.nowak (a.nowak@corp.local) | OU: OU=HR,OU=Corp_Users,DC=corp,DC=local | Groups: GRP_All_Employees, GRP_HR_Access | TempPass: oNp*8qI#V93t
+[2026-11-27 15:47:46] [INFO] [Mock] ONBOARDED: p.zielinski (p.zielinski@corp.local) | OU: OU=IT,OU=Corp_Users,DC=corp,DC=local | Groups: GRP_All_Employees, GRP_IT_Admins | TempPass: %a4V2&ob5QiO
+[2026-11-27 15:47:46] [INFO] [Mock] OFFBOARDED: j.kowalski | Account disabled, RBAC groups revoked, moved to OU=Disabled_Users,DC=corp,DC=local
+[2026-11-27 15:47:46] [WARN] [Mock] User 't.wojcik' not found in Mock AD for offboarding
